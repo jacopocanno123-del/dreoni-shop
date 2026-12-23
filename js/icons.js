@@ -1,3 +1,4 @@
+/* © 2026 jacopocanno123-del. Tutti i diritti riservati. Anteprima dimostrativa: vietato copiare o riutilizzare codice e design senza permesso scritto. Vedi LICENSE.md */
 /* Icone Dreoni: tratto nero = sedile e contesto, rosso = la parte che compri */
 (function(){
 const R='var(--red)';

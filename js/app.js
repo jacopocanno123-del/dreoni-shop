@@ -1,3 +1,4 @@
+/* © 2026 jacopocanno123-del. Tutti i diritti riservati. Anteprima dimostrativa: vietato copiare o riutilizzare codice e design senza permesso scritto. Vedi LICENSE.md */
 (function(){
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
